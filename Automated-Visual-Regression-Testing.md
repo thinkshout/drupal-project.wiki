@@ -1,4 +1,12 @@
-## Needs (MH = Must Have / NTH = Nice To Have)
+## Use cases
+* Check for changes before pushing new code live (compare Pantheon develop to live or multidev to live)
+* See how the site renders on various browsers/devices (just screenshots, not diffs)
+* Comparing local dev is possible using ngrok but not sure our need is strong.
+* Comparing the same site over time is possible but not sure if our need for that is strong.
+* Useful for clients that make changes themselves (like enabling a module), perhaps a periodic check.
+
+## Needs
+MH = Must Have / NTH = Nice To Have
 * Sources
   * MH: Manual list of pages (kitchen sink page, unique pages)
   * NTH: Google Analytics integration (automatically test most popular pages)
@@ -20,13 +28,6 @@
   * MH: Different resolutions
   * MH: Scripting option (log in, do a purchase, fill out a form, etc.)
   * MH: Exclude certain items (by css selector) from diff
-
-## Use cases
-* Check for changes before pushing new code live (compare Pantheon develop to live or multidev to live)
-* See how the site renders on various browsers/devices (just screenshots, not diffs)
-* Comparing local dev is possible using ngrok but not sure our need is strong.
-* Comparing the same site over time is possible but not sure if our need for that is strong.
-* Useful for clients that make changes themselves (like enabling a module), perhaps a periodic check.
 
 ## Screener.io
 * GitHub PR integration
