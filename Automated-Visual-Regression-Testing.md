@@ -67,9 +67,8 @@ Compare two multidevs: VR-DEV & VR-LIVE
 4. `git pull`
 5. `git checkout develop`
 6. `git branch -d vr-dev`
-7. `git pull`
-8. `git checkout -b vr-dev`
-9. `git push --set-upstream origin vr-dev -f` 
+7. `git checkout -b vr-dev`
+8. `git push --set-upstream origin vr-dev -f` 
 
 10. `git checkout vr-live`
 11. `git pull`
