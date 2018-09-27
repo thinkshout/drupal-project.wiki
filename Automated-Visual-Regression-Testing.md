@@ -65,7 +65,7 @@ Compare two multidevs: VR-DEV & VR-LIVE
 2. `cd feeding-america`
 
 3. `git checkout vr-dev`
-4. `git pull`
+4. ~~`git pull`~~
 5. `git checkout develop`
 6. `git branch -d vr-dev`
 7. `git checkout -b vr-dev`
