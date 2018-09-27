@@ -61,15 +61,26 @@ Compare two multidevs: VR-DEV & VR-LIVE
 13. updb, entity-update, etc. (look at robo deploy command for details)
 
 ## Test Script
-2. `git clone ssh://codeserver.dev.014daaf7-265c-4d32-b8d8-bbea9e3b765a@codeserver.dev.014daaf7-265c-4d32-b8d8-bbea9e3b765a.drush.in:2222/~/repository.git feeding-america`
-3. `cd feeding-america`
-4. `git checkout pantheon_develop_1`
-5. `git tag -f pantheon_vr-dev_1`
-6. `git tag | grep pantheon_live_ | sort -k1.15n | tail -1 | xargs git checkout`
-7. `git tag -f pantheon_vr-live_1`
-8. `git push
-9. `terminus remote:drush feeding-america.develop -- config-import --partial -y`
-10. `terminus remote:drush feeding-america.develop -- cr`
-11. `terminus remote:drush feeding-america.develop -- entity-updates -y`
-12. `terminus remote:drush feeding-america.develop -- updb -y`
-13. `terminus remote:drush feeding-america.develop -- config-import -y`
+1. `git clone ssh://codeserver.dev.014daaf7-265c-4d32-b8d8-bbea9e3b765a@codeserver.dev.014daaf7-265c-4d32-b8d8-bbea9e3b765a.drush.in:2222/~/repository.git feeding-america`
+2. `cd feeding-america`
+3. `git checkout vr-dev`
+4. `git pull`
+5. `git checkout develop`
+6. `git branch -d vr-dev`
+7. `git pull`
+8. `git checkout -b vr-dev`
+9. `git push --set-upstream origin vr-dev -f` 
+
+10. `git checkout vr-live`
+11. `git pull`
+12. `git checkout master`
+13. `git branch -d vr-live`
+14. `git pull`
+15. `git checkout -b vr-live`
+16. `git push --set-upstream origin vr-live -f`
+
+17. `terminus remote:drush feeding-america.develop -- config-import --partial -y`
+18. `terminus remote:drush feeding-america.develop -- cr`
+19. `terminus remote:drush feeding-america.develop -- entity-updates -y`
+20. `terminus remote:drush feeding-america.develop -- updb -y`
+21. `terminus remote:drush feeding-america.develop -- config-import -y`
