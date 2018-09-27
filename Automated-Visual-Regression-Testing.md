@@ -84,6 +84,7 @@ Compare two multidevs: VR-DEV & VR-LIVE
 18. `terminus remote:drush feeding-america.vr-dev -- config-import -y`
 19. `terminus remote:drush feeding-america.vr-dev -- cr`
 
+* Do I really want this for live? I don't think I do. Cache clear should suffice.
 20. `terminus remote:drush feeding-america.vr-live -- config-import --partial -y`
 21. `terminus remote:drush feeding-america.vr-live -- cr`
 22. `terminus remote:drush feeding-america.vr-live -- entity-updates -y`
