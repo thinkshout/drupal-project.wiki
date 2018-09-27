@@ -61,7 +61,6 @@ Compare two multidevs: VR-DEV & VR-LIVE
 13. updb, entity-update, etc. (look at robo deploy command for details)
 
 ## Test Script
-1. checkout pantheon repo
 2. git clone ssh://codeserver.dev.014daaf7-265c-4d32-b8d8-bbea9e3b765a@codeserver.dev.014daaf7-265c-4d32-b8d8-bbea9e3b765a.drush.in:2222/~/repository.git feeding-america
 3. cd feeding-america
 4. git checkout pantheon_develop_1
