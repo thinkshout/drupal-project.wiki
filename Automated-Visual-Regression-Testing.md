@@ -90,3 +90,8 @@ MH = Must Have / NTH = Nice To Have
 * `terminus remote:drush feeding-america.vr-dev -- updb -y`
 * `terminus remote:drush feeding-america.vr-dev -- config-import -y`
 * `terminus remote:drush feeding-america.vr-dev -- cr`
+
+## Todo
+* Create new Project in screener (waiting for support help)
+* Set CircleCI environment variables for feam: https://circleci.com/gh/thinkshout/feeding-america/edit#env-vars (look at https://circleci.com/gh/thinkshout/calc/edit#env-vars for what's needed)
+* Push CircleCI code from screener branch.
