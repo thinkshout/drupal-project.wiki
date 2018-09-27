@@ -41,5 +41,5 @@ MH = Must Have / NTH = Nice To Have
 * Selenium scripts by page
 * Recorder (chrome plugin) to create test scripts.
 * Currently no real device testing (despite BrowserStack integration). They are looking into this option, I’m expecting more information on this in the next two weeks.
-* Pricing: 50 a month (billed yearly) or 29 a month (billed monthly) for 10K pages a month. Any number of users/projects.
-  * Added cost for BrowserStack Automate. 500 a month for unlimited, 10 concurrent devices, SauceLabs charges between 50 (2000 minutes) and 00 a month (unlimited) for 2 concurrent devices.
+* Pricing: $250 a month (billed yearly) or $329 a month (billed monthly) for 10K pages a month. Any number of users/projects.
+  * Added cost for BrowserStack Automate. $500 a month for unlimited, 10 concurrent devices, SauceLabs charges between $350 (2000 minutes) and $600 a month (unlimited) for 2 concurrent devices.
