@@ -61,40 +61,32 @@ Compare two multidevs: VR-DEV & VR-LIVE
 13. updb, entity-update, etc. (look at robo deploy command for details)
 
 ## Test Script
-1. `git clone ssh://codeserver.dev.014daaf7-265c-4d32-b8d8-bbea9e3b765a@codeserver.dev.014daaf7-265c-4d32-b8d8-bbea9e3b765a.drush.in:2222/~/repository.git feeding-america`
-2. `cd feeding-america`
+* NTH: Use CircleCI Workflows/Jobs to run things concurrently and speed up this process.
+`git clone ssh://codeserver.dev.014daaf7-265c-4d32-b8d8-bbea9e3b765a@codeserver.dev.014daaf7-265c-4d32-b8d8-bbea9e3b765a.drush.in:2222/~/repository.git feeding-america`
+`cd feeding-america`
 
-3. `git checkout vr-dev`
-4. ~~`git pull`~~
-5. `git checkout develop`
-6. `git branch -d vr-dev`
-7. `git checkout -b vr-dev`
-8. `git push --set-upstream origin vr-dev -f` 
+`git checkout vr-dev`
+`git checkout develop`
+`git branch -d vr-dev`
+`git checkout -b vr-dev`
+`git push --set-upstream origin vr-dev -f` 
 
-9. `git checkout vr-live`
-10. `git checkout master`
-11. `git branch -d vr-live`
-12. `git checkout -b vr-live`
-13. `git push --set-upstream origin vr-live -f`
+`git checkout vr-live`
+`git checkout master`
+`git branch -d vr-live`
+`git checkout -b vr-live`
+`git push --set-upstream origin vr-live -f`
 
-terminus env:wake feeding-america.vr-dev
-terminus env:wake feeding-america.vr-live
-terminus env:clone-content campaign-legal-center.live vr-dev -y
-terminus env:clone-content campaign-legal-center.live vr-live -y
-terminus env:clear-cache feeding-america.vr-dev
-terminus env:clear-cache feeding-america.vr-live
+`terminus env:wake feeding-america.vr-dev`
+`terminus env:wake feeding-america.vr-live`
+`terminus env:clone-content feeding-america.live vr-dev -y`
+`terminus env:clone-content feeding-america.live vr-live -y`
+`terminus env:clear-cache feeding-america.vr-dev`
+`terminus env:clear-cache feeding-america.vr-live`
 
-14. `terminus remote:drush feeding-america.vr-dev -- config-import --partial -y`
-15. `terminus remote:drush feeding-america.vr-dev -- cr`
-16. `terminus remote:drush feeding-america.vr-dev -- entity-updates -y`
-17. `terminus remote:drush feeding-america.vr-dev -- updb -y`
-18. `terminus remote:drush feeding-america.vr-dev -- config-import -y`
-19. `terminus remote:drush feeding-america.vr-dev -- cr`
-
-* Do I really want this for live? I don't think I do. Cache clear should suffice.
-20. `terminus remote:drush feeding-america.vr-live -- config-import --partial -y`
-21. `terminus remote:drush feeding-america.vr-live -- cr`
-22. `terminus remote:drush feeding-america.vr-live -- entity-updates -y`
-23. `terminus remote:drush feeding-america.vr-live -- updb -y`
-24. `terminus remote:drush feeding-america.vr-live -- config-import -y`
-25. `terminus remote:drush feeding-america.vr-live -- cr`
+`terminus remote:drush feeding-america.vr-dev -- config-import --partial -y`
+`terminus remote:drush feeding-america.vr-dev -- cr`
+`terminus remote:drush feeding-america.vr-dev -- entity-updates -y`
+`terminus remote:drush feeding-america.vr-dev -- updb -y`
+`terminus remote:drush feeding-america.vr-dev -- config-import -y`
+`terminus remote:drush feeding-america.vr-dev -- cr`
