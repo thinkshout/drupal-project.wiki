@@ -77,6 +77,13 @@ Compare two multidevs: VR-DEV & VR-LIVE
 12. `git checkout -b vr-live`
 13. `git push --set-upstream origin vr-live -f`
 
+terminus env:wake feeding-america.vr-dev
+terminus env:wake feeding-america.vr-live
+terminus env:clone-content campaign-legal-center.live vr-dev -y
+terminus env:clone-content campaign-legal-center.live vr-live -y
+terminus env:clear-cache feeding-america.vr-dev
+terminus env:clear-cache feeding-america.vr-live
+
 14. `terminus remote:drush feeding-america.vr-dev -- config-import --partial -y`
 15. `terminus remote:drush feeding-america.vr-dev -- cr`
 16. `terminus remote:drush feeding-america.vr-dev -- entity-updates -y`
