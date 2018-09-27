@@ -63,6 +63,7 @@ Compare two multidevs: VR-DEV & VR-LIVE
 ## Test Script
 1. `git clone ssh://codeserver.dev.014daaf7-265c-4d32-b8d8-bbea9e3b765a@codeserver.dev.014daaf7-265c-4d32-b8d8-bbea9e3b765a.drush.in:2222/~/repository.git feeding-america`
 2. `cd feeding-america`
+
 3. `git checkout vr-dev`
 4. `git pull`
 5. `git checkout develop`
@@ -76,8 +77,16 @@ Compare two multidevs: VR-DEV & VR-LIVE
 12. `git checkout -b vr-live`
 13. `git push --set-upstream origin vr-live -f`
 
-14. `terminus remote:drush feeding-america.develop -- config-import --partial -y`
-15. `terminus remote:drush feeding-america.develop -- cr`
-16. `terminus remote:drush feeding-america.develop -- entity-updates -y`
-17. `terminus remote:drush feeding-america.develop -- updb -y`
-18. `terminus remote:drush feeding-america.develop -- config-import -y`
+14. `terminus remote:drush feeding-america.vr-dev -- config-import --partial -y`
+15. `terminus remote:drush feeding-america.vr-dev -- cr`
+16. `terminus remote:drush feeding-america.vr-dev -- entity-updates -y`
+17. `terminus remote:drush feeding-america.vr-dev -- updb -y`
+18. `terminus remote:drush feeding-america.vr-dev -- config-import -y`
+19. `terminus remote:drush feeding-america.vr-dev -- cr`
+
+20. `terminus remote:drush feeding-america.vr-live -- config-import --partial -y`
+21. `terminus remote:drush feeding-america.vr-live -- cr`
+22. `terminus remote:drush feeding-america.vr-live -- entity-updates -y`
+23. `terminus remote:drush feeding-america.vr-live -- updb -y`
+24. `terminus remote:drush feeding-america.vr-live -- config-import -y`
+25. `terminus remote:drush feeding-america.vr-live -- cr`
