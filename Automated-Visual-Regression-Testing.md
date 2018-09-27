@@ -43,3 +43,19 @@ MH = Must Have / NTH = Nice To Have
 * Currently no real device testing (despite BrowserStack integration). They are looking into this option, I’m expecting more information on this in the next two weeks.
 * Pricing: $250 a month (billed yearly) or $329 a month (billed monthly) for 10K pages a month. Any number of users/projects.
   * Added cost for BrowserStack Automate. $500 a month for unlimited, 10 concurrent devices, SauceLabs charges between $350 (2000 minutes) and $600 a month (unlimited) for 2 concurrent devices.
+
+## Test Plan
+Compare two multidevs: VR-DEV & VR-LIVE
+1. checkout pantheon repo
+2. git branch -d vr-dev
+3. git checkout develop
+4. git pull
+5. git checkout -b vr-dev
+6. git push
+7. git branch -d vr-live
+8. git checkout master
+9. git pull
+10. git checkout -b vr-live
+11. git push
+12. config-import for vr-dev
+13. updb, entity-update, etc. (look at robo deploy command for details)
