@@ -44,6 +44,10 @@ MH = Must Have / NTH = Nice To Have
 * Pricing: $250 a month (billed yearly) or $329 a month (billed monthly) for 10K pages a month. Any number of users/projects.
   * Added cost for BrowserStack Automate. $500 a month for unlimited, 10 concurrent devices, SauceLabs charges between $350 (2000 minutes) and $600 a month (unlimited) for 2 concurrent devices.
 
+## Screener Questions
+* How do I delete a test group?
+* Is there a way to have file based config that we can have in our repo instead of just in the UI?
+
 ## Test Plan
 Compare two multidevs: VR-DEV & VR-LIVE
 1. checkout pantheon repo
