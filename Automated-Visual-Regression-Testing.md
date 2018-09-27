@@ -70,16 +70,14 @@ Compare two multidevs: VR-DEV & VR-LIVE
 7. `git checkout -b vr-dev`
 8. `git push --set-upstream origin vr-dev -f` 
 
-10. `git checkout vr-live`
-11. `git pull`
-12. `git checkout master`
-13. `git branch -d vr-live`
-14. `git pull`
-15. `git checkout -b vr-live`
-16. `git push --set-upstream origin vr-live -f`
+9. `git checkout vr-live`
+10. `git checkout master`
+11. `git branch -d vr-live`
+12. `git checkout -b vr-live`
+13. `git push --set-upstream origin vr-live -f`
 
-17. `terminus remote:drush feeding-america.develop -- config-import --partial -y`
-18. `terminus remote:drush feeding-america.develop -- cr`
-19. `terminus remote:drush feeding-america.develop -- entity-updates -y`
-20. `terminus remote:drush feeding-america.develop -- updb -y`
-21. `terminus remote:drush feeding-america.develop -- config-import -y`
+14. `terminus remote:drush feeding-america.develop -- config-import --partial -y`
+15. `terminus remote:drush feeding-america.develop -- cr`
+16. `terminus remote:drush feeding-america.develop -- entity-updates -y`
+17. `terminus remote:drush feeding-america.develop -- updb -y`
+18. `terminus remote:drush feeding-america.develop -- config-import -y`
