@@ -48,21 +48,17 @@ MH = Must Have / NTH = Nice To Have
 * How do I delete a test group?
 * Is there a way to have file based config that we can have in our repo instead of just in the UI?
 
-## Test Plan
-Compare two multidevs: VR-DEV & VR-LIVE
-1. checkout pantheon repo
-2. git branch -d vr-dev
-3. git checkout develop
-4. git pull
-5. git checkout -b vr-dev
-6. git push
-7. git branch -d vr-live
-8. git checkout master
-9. git pull
-10. git checkout -b vr-live
-11. git push
-12. config-import for vr-dev
-13. updb, entity-update, etc. (look at robo deploy command for details)
+## Test plan
+* To minimize changes of false positives, we're comparing two Pantheon multidevs. 
+* One multidev is a copy of the live site: vr-live.
+  * Database and files are a direct copy from live.
+  * Code is the master branch which can be different from the real live site code but in most cases that should be fine. We can switch to the real live branch if we ever see a need for it.
+  * We're not using live directly because we're doing a cache clear to minimize false positives and we don't want to do that on the live site.
+* The other is a copy of the live site with code from the develop branch: vr-dev.
+  * Database and files are a direct copy from live.
+  * Code is from the develop branch.
+  * On this environment we're doing config import, entity updates, database updates, cache clear.
+* Screener will then compare the two environments on a PR from develop to master
 
 ## Test Script
 * NTH: Use CircleCI Workflows/Jobs to run things concurrently and speed up this process.
