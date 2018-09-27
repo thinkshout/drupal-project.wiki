@@ -1,0 +1,44 @@
+## Needs (MH = Must Have / NTH = Nice To Have)
+* Sources
+  * MH: Manual list of pages (kitchen sink page, unique pages)
+  * NTH: Google Analytics integration (automatically test most popular pages)
+  * NTH: Crawler/spider (not always a great option, slow, chance of duplicates)
+* Ways to run
+  * MH: Automatically with CI
+    * On commit
+    * On PR
+    * On merge to develop (mostly for merge conflicts)
+  * MH: Manually by Dev
+  * NTH: Manually by PM
+* Presentation
+  * NTH: Difference yes/no
+  * MH: Gallery with diffs (image or DOM based)
+* Needs
+  * MH: Different browsers
+  * NTH: Different devices (emulator/simulator/real device)
+    * NTH: Browserstack or SauceLabs compatibility
+  * MH: Different resolutions
+  * MH: Scripting option (log in, do a purchase, fill out a form, etc.)
+  * MH: Exclude certain items (by css selector) from diff
+
+## Use cases
+* Check for changes before pushing new code live (compare Pantheon develop to live or multidev to live)
+* See how the site renders on various browsers/devices (just screenshots, not diffs)
+* Comparing local dev is possible using ngrok but not sure our need is strong.
+* Comparing the same site over time is possible but not sure if our need for that is strong.
+* Useful for clients that make changes themselves (like enabling a module), perhaps a periodic check.
+
+## Screener.io
+* GitHub PR integration
+* CircleCI integration (run on commit)
+* Slack integration (notification when comparison completes)
+* Compare two versions of the site or one version over time.
+* Included browsers: Chrome, Firefox, IE 11, Chrome mobile device emulation (not up-to-date).
+* BrowserStack integration (Chrome, Firefox, Safari 11.1, IE 11, Edge 17)
+* Various resolution options
+* Paste in pages to compare
+* Selenium scripts by page
+* Recorder (chrome plugin) to create test scripts.
+* Currently no real device testing (despite BrowserStack integration). They are looking into this option, I’m expecting more information on this in the next two weeks.
+* Pricing: 50 a month (billed yearly) or 29 a month (billed monthly) for 10K pages a month. Any number of users/projects.
+  * Added cost for BrowserStack Automate. 500 a month for unlimited, 10 concurrent devices, SauceLabs charges between 50 (2000 minutes) and 00 a month (unlimited) for 2 concurrent devices.
