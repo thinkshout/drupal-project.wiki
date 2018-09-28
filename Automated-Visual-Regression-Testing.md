@@ -46,7 +46,7 @@ MH = Must Have / NTH = Nice To Have
 
 ## Screener Questions
 * There seems to be a maximum height for page capture. For kitchen sink page this is causing trouble. Any chance we can increase that maximum?
-* Seeing diffs due to externally loaded javascript (addthis). Guessing only solution here is a time delay. Any ideas on how to tackle?
+* Seeing diffs due to externally loaded javascript (addthis). Guessing only solution here is a time delay. Any ideas on how to tackle? Using a script perhaps for specific pages?
 * Is there a way to have file based config that we can have in our repo instead of just in the UI?
 
 ## Test plan
