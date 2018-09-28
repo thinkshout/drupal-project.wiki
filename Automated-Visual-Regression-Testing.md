@@ -45,7 +45,8 @@ MH = Must Have / NTH = Nice To Have
   * Added cost for BrowserStack Automate. $500 a month for unlimited, 10 concurrent devices, SauceLabs charges between $350 (2000 minutes) and $600 a month (unlimited) for 2 concurrent devices.
 
 ## Screener Questions
-* How do I delete a test group?
+* There seems to be a maximum height for page capture. For kitchen sink page this is causing trouble. Any chance we can increase that maximum?
+* Seeing diffs due to externally loaded javascript (addthis). Guessing only solution here is a time delay. Any ideas on how to tackle?
 * Is there a way to have file based config that we can have in our repo instead of just in the UI?
 
 ## Test plan
