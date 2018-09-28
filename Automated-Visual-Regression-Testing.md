@@ -95,3 +95,4 @@ MH = Must Have / NTH = Nice To Have
 * Create new Project in screener
 * Set CircleCI environment variables: https://screener.io/docs/continuous-integration Look for environment variables.
 * Add visual regression code to .circleci/config.yml.
+* During project build, have a kitchen sink page where every block, paragraph, etc. gets added. Set metatag to disable search indexes from indexing it. Make sure it doesn't end up in views.
