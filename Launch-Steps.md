@@ -1,0 +1,1 @@
+- [ ] Disable frontpage view so we don't have a page at /node and rss.xml.
