@@ -1,2 +1,3 @@
 - [ ] Disable frontpage view so we don't have a page at /node and rss.xml.
 - [ ] Disable taxonomy_term view so we don't have a page at /taxonomy/term/% and /taxonomy/term/%/feed.
+- [ ] If we don't use a third-party email service, add SPF record: https://pantheon.io/docs/email/#are-there-spf-records-for-pantheons-local-mta-postfix
