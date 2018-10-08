@@ -4,6 +4,7 @@
 - [ ] If we don't use a third-party email service, add SPF record: https://pantheon.io/docs/email/#are-there-spf-records-for-pantheons-local-mta-postfix
 - [ ] Set custom 404
 - [ ] Turn off cron (Pantheon has its own cron agent)
+- [ ] Change site email to client one.
 
 * Security
 - [ ] enable and configure hsts (HTTP Strict Transport Security) module https://pantheon.io/docs/hsts/
