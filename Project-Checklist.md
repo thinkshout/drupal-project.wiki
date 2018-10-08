@@ -8,3 +8,6 @@
 
 * Security
 - [ ] enable and configure hsts (HTTP Strict Transport Security) module https://pantheon.io/docs/hsts/
+
+* To be decided
+- [ ] enable and configure two factor authentication?
