@@ -25,3 +25,4 @@
 * Project setup
 * Launch steps
 * Standard tickets (content type creation, block creation view creation, etc.)
+* Include visual regression into ticket (add everything you build onto a kitchen sink page). That page can also be used for QA.
