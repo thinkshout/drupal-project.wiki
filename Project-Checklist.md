@@ -5,6 +5,7 @@
 - [ ] Set custom 404
 - [ ] Turn off cron (Pantheon has its own cron agent)
 - [ ] Change site email to client one.
+- [ ] Add image_style_warmer to pre-generate all images for all image styles
 
 * Security
 - [ ] enable and configure hsts (HTTP Strict Transport Security) module https://pantheon.io/docs/hsts/
