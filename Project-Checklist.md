@@ -20,13 +20,14 @@
 * https://docs.google.com/spreadsheets/d/1VCRvnUP83D6ehqoCnOM4P-VFSChWca22q0Xrm_7Kwyc/edit?ts=5a69175d#gid=0
 * https://github.com/thinkshout/calc/issues/171
 * https://github.com/thinkshout/wfw/issues/341
-* Spec sheet
-* Migration plan
-  * Strategy has own version, can we combine (use ours)?
-* Project setup
-* Launch steps
-* Standard tickets (content type creation, block creation view creation, paragraph creation, etc.)
-* Budget sheet (can we use spec sheet as source?)
-* Include visual regression into ticket (add everything you build onto a kitchen sink page). That page can also be used for QA.
 * https://drive.google.com/drive/u/1/folders/120f82N159CUpmbCtej9bScckFKdDaV60
-* Wordpress vs Drupal documentation? Can we combine somehow?
+
+1. Launch steps
+2. Spec sheet
+3. Standard tickets (content type creation, block creation view creation, paragraph creation, etc.)
+4. Project setup
+5. Budget sheet (can we use spec sheet as source?)
+6. Migration plan
+ * Strategy has own version, can we combine (use ours)?
+7. Include visual regression into ticket (add everything you build onto a kitchen sink page). That page can also be used for QA.
+8. Wordpress vs Drupal documentation? Can we combine somehow?
