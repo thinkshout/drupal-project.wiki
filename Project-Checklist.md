@@ -29,3 +29,4 @@
 * Budget sheet (can we use spec sheet as source?)
 * Include visual regression into ticket (add everything you build onto a kitchen sink page). That page can also be used for QA.
 * https://drive.google.com/drive/u/1/folders/120f82N159CUpmbCtej9bScckFKdDaV60
+* Wordpress vs Drupal documentation? Can we combine somehow?
