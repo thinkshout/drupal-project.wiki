@@ -17,3 +17,4 @@
 * https://docs.google.com/spreadsheets/d/1F9y9EsZt4NKmoukFXMSGpyS85q9PQATDLXlX7nDvjzc/edit#gid=1635774189
 * https://docs.google.com/spreadsheets/d/1p-Bq29Kyo2I7txuc-US4pFIJlKAwWAfVAWcI9d1zLDI/edit?usp=sharing
 * https://docs.google.com/spreadsheets/d/1VCRvnUP83D6ehqoCnOM4P-VFSChWca22q0Xrm_7Kwyc/edit?ts=5a69175d#gid=0
+* https://github.com/thinkshout/calc/issues/171
