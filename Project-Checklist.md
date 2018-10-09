@@ -22,8 +22,10 @@
 * https://github.com/thinkshout/wfw/issues/341
 * Spec sheet
 * Migration plan
+  * Strategy has own version, can we combine (use ours)?
 * Project setup
 * Launch steps
-* Standard tickets (content type creation, block creation view creation, etc.)
+* Standard tickets (content type creation, block creation view creation, paragraph creation, etc.)
+* Budget sheet (can we use spec sheet as source?)
 * Include visual regression into ticket (add everything you build onto a kitchen sink page). That page can also be used for QA.
 * https://drive.google.com/drive/u/1/folders/120f82N159CUpmbCtej9bScckFKdDaV60
