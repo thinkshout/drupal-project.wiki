@@ -27,7 +27,7 @@
 3. Standard tickets (content type creation, block creation view creation, paragraph creation, etc.)
 4. Project setup
 5. Budget sheet (can we use spec sheet as source?)
-6. Migration plan
+6. Migration plan https://docs.google.com/document/d/1l2Qd-8ERqUC032hlua5npiCrLgfw9Dy3pFp0Bkl6FDo/edit#
  * Strategy has own version, can we combine (use ours)?
 7. Include visual regression into ticket (add everything you build onto a kitchen sink page). That page can also be used for QA.
 8. Wordpress vs Drupal documentation? Can we combine somehow?
